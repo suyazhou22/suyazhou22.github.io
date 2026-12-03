@@ -1,0 +1,30 @@
+body {
+	background-image: url('horse.jpg');
+	background-size: cover;
+	background-attachment: fixed;
+	background-position: center;
+}
+ img {
+ 	position: fixed;
+ 	width: 440px;
+ 	height: auto;
+ 	right:-85px;
+ 	bottom: -55px;
+ }
+
+svg:hover {
+  fill: darkred;
+}
+
+svg {
+  width: 4em;
+  height: auto;
+  fill: red;
+  display: darkred;
+  margin-top: auto;
+
+}
+
+svg:active {
+	fill: royalblue;
+}
